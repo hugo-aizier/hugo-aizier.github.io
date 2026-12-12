@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hugo Aizier | Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    
+    <!--Bootstrap jsdelivr-->
+    <script src=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js "></script>
+    <link href=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css " rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!--Fin Bootstrap jsdelivr-->
+    <style>
+        body { color: #212529; background-color: #ffffff; }
+        .section-padding { padding: 4.5rem 0; }
+        .bg-light-subtle { background-color: #f8f9fa; }
+        .tech-badge { font-family: monospace; font-size: 0.85rem; }
+        .card { border: 1px solid #e9ecef; transition: border-color 0.2s; }
+        .card:hover { border-color: #0d6efd; }
+    </style>
+    
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Hugo Aizier</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#projets">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#expériences">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#competences">Skills</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="#parcours">Education</a></li> -->
+                    <!-- <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li> -->
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <div class="btn-group btn-group-sm" role="group">
+                            <a href="index.html" class="btn btn-outline-dark">FR</a>
+                            <a href="en.html" class="btn btn-dark active">EN</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- En-tête / Hero -->
+    <header class="section-padding border-bottom">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <!-- <p class="text-primary fw-semibold mb-2">Lorem ipsum dolor sit amet — Consectetur adipiscing</p> -->
+                    <h1 class="display-5 fw-bold mb-3">Welcome to my university portfolio! </h1>
+                    <p class="lead text-muted mb-4">
+                        Explore the projects I have worked on during my studies.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <!-- <a href="#" target="_blank" class="btn btn-primary">
+                            <i class="bi bi-file-earmark-pdf me-1"></i> Lorem Ipsum (FR)
+                        </a>
+                        <a href="#" target="_blank" class="btn btn-outline-dark">
+                            <i class="bi bi-github me-1"></i> GitHub
+                        </a> -->
+                        <a href="https://www.linkedin.com/in/hugo-aizier-813110384" target="_blank" class="btn btn-primary">
+                            <i class="bi bi-linkedin me-1"></i>LinkedIn
+                        </a>
+                        <a href="https://www.groupe-insa.fr/preparer/nos-formations/ingenieur/systemes-embarques-et-telecommunications" target="_blank" class="btn btn-primary">
+                            <i class="bi me-1"></i>INSA Hauts-de-France Embedded Systems
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Projets -->
+    <section id="projets" class="section-padding bg-light-subtle border-bottom">
+        <div class="container">
+            <h2 class="h3 fw-bold mb-4">Projects</h2>
+            <div class="row g-4">
+                
+                <!-- Projet 1 -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/img/Projet_drone.png" class="card-img-top border-bottom" alt="Projet 1">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title fw-bold">Drone detection by acoustic signals</h3>
+                            <h4 class="h6 card-title fw-bold">Objective:</h4><br>
+                            <p class="card-text text-muted small mb-3">Apply TDOA acoustic geolocation principle and build a complete analog acquisition chain (amplification and filtering). Use signal processing to find the drone's direction of arrival and display it on an LED ring driven by an ESP32.</p>    
+                            <h4 class="h6 card-title fw-bold">Work done:</h4>
+                            <ul class="mb-3">
+                                <li class="card-text text-muted small mb-3">Designed an analog signal acquisition chain (filtering, amplification), validated using LTspice and MATLAB</li>
+                                <li class="card-text text-muted small mb-3">Estimated the drone's direction of arrival with two microphones and displayed it on an RGB LED ring controlled by an ESP32</li>
+                            </ul>
+                            <div class="mb-3">
+                                <span class="badge bg-light text-dark border tech-badge">Matlab</span>
+                                <span class="badge bg-light text-dark border tech-badge">LTSpice</span>
+                                <span class="badge bg-light text-dark border tech-badge">Arduino ESP-32</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/img/Projet2.png" class="card-img-top border-bottom" alt="Projet 2">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title fw-bold">Bluetooth medical bracelet</h3>
+                            <h4 class="h6 card-title fw-bold">Objective:</h4><br>
+                            <p class="card-text text-muted small mb-3">Prototype a Bluetooth Low Energy (BLE) medical bracelet for elderly people that quickly detects fever or falls while working with I2C sensors and BLE.</p>    
+                            <h4 class="h6 card-title fw-bold">Work done:</h4>
+                            <ul class="mb-3">
+                                <li class="card-text text-muted small mb-3">Programmed ESP32 with two sensors (heat and accelerometer sensors).</li>
+                                <li class="card-text text-muted small mb-3">Programmed a Python application to manage a bracelet and see in real time the temperature and the state of the patient.</li>
+                            </ul>
+
+                            
+                            <div class="mb-3">
+                                <span class="badge bg-light text-dark border tech-badge">Arduino ESP-32</span>
+                                <span class="badge bg-light text-dark border tech-badge">BLE</span>
+                                <span class="badge bg-light text-dark border tech-badge">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/img/Projet3.png" class="card-img-top border-bottom" alt="Projet 3">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title fw-bold">Hybrid IoT network using LTE and Zigbee</h3>
+                            <h4 class="h6 card-title fw-bold">Objective:</h4><br>
+                            <p class="card-text text-muted small mb-3">Deploy an IoT network with multiple technologies (private LTE-M network and Zigbee light and sensors). We wanted to control Home Assistant via a UE from the 4G network.</p>    
+                            <h4 class="h6 card-title fw-bold">Work done:</h4>
+                            <ul class="mb-3">
+                                <li class="card-text text-muted small mb-3">Deployed a Zigbee network with custom light (programmed with ESP32) and SONNOF sensors.</li>
+                                <li class="card-text text-muted small mb-3">Configured RF cells and deployed a private LTE-M network with the ARCEP authorization (Authorization to use TDD channel 38).</li>
+                                <li class="card-text text-muted small mb-3">Dashboards accessible from an 4G terminal (Iphone).</li>
+                            </ul>
+                            <div class="mb-3">
+                                <span class="badge bg-light text-dark border tech-badge">srsRAN</span>
+                                <span class="badge bg-light text-dark border tech-badge">OpenAirInterface</span>
+                                <span class="badge bg-light text-dark border tech-badge">Zigbee</span>
+                                <span class="badge bg-light text-dark border tech-badge">Home Assistant</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/img/Projet4.png" class="card-img-top border-bottom" alt="Projet 4">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title fw-bold">Guitar Overdrive Pedal</h3>
+                            <h4 class="h6 card-title fw-bold">Objective:</h4><br>
+                            <p class="card-text text-muted small mb-3">Recreate an iconic guitar, understand each part of the circuit and study its frequencies through a spectrum analysis.</p>    
+                            <h4 class="h6 card-title fw-bold">Work done:</h4>
+                            <ul class="mb-3">
+                                <li class="card-text text-muted small mb-3">Designed an analog guitar overdrive pedal circuit using KiCad</li>
+                                <li class="card-text text-muted small mb-3">Assembled the PCB</li>
+
+                            </ul>
+                            <div class="mb-3">
+                                <span class="badge bg-light text-dark border tech-badge">KiCad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expériences" class="section-padding bg-light-subtle border-bottom">
+        <div class="container">
+            <h2 class="h3 fw-bold mb-4">Experience</h2>
+            <div class="row g-4">
+                <!-- Stage 1  -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/img/StageSuez.png" class="card-img-top border-bottom" alt="BUT2">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title fw-bold">Internship at SUEZ Eau France</h3>
+                            <h4 class="h6 card-title fw-bold">Main tasks:</h4>
+                            <ul class="mb-3">
+                                <li class="card-text text-muted small mb-3">Deployed and configured a VMware virtualization server</li>
+                                <li class="card-text text-muted small mb-3">Configured industrial network equipment and data loggers</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Stage 2  -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/img/StageFollower.png" class="card-img-top border-bottom" alt="BUT3">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title fw-bold">Internship at Follower Products</h3>
+                            <h4 class="h6 card-title fw-bold">Main tasks:</h4>
+                            <ul class="mb-3">
+                                <li class="card-text text-muted small mb-3">Developed a BLE debugging tool based on an ESP32 with an e-paper display (Arduino C++) to support electronics engineers in the development of new BLE products.</li>
+                                <li class="card-text text-muted small mb-3">Integrated LTE-M and LoRaWAN sensors (Dragino distance and door sensors) into the company's IoT architecture.</li>
+                                <li class="card-text text-muted small mb-3">Developed a dashboard using Kuzzle to monitor the fleet of sensors</li>
+                                <li class="card-text text-muted small mb-3">Researched M2M SIM card providers.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="section-padding bg-light-subtle border-bottom">
+        <div class="container">
+            <h2 class="h3 fw-bold mb-4">Skills</h2>
+             <ul class="mb-3">
+                <li class="card-text text-muted mb-2">Electronics: </li>
+                <ul class="mb-3">
+                    <li class="card-text text-muted small mb-3">KiCad, LTspice (basic knowledge)</li>
+                </ul>   
+            </ul>
+            <ul class="mb-3">
+                <li class="card-text text-muted mb-2">Telecommunications/RF: </li>
+                <ul class="mb-3">
+                    <li class="card-text text-muted small mb-3">GNU Radio (SDR), 4NEC2 (Antenna modeling), srsRAN, OpenAirInterface</li>
+                </ul>
+            </ul>
+            <ul class="mb-3">
+                <li class="card-text text-muted mb-2">IoT protocols & tools: </li>
+                <ul class="mb-3">
+                    <li class="card-text text-muted small mb-3">LoRaWAN, Zigbee, BLE, Node-RED, ChirpStack, MQTT, Zigbee2MQTT, Home Assistant, Kuzzle, Grafana</li>
+                </ul>
+            </ul>
+            <ul class="mb-3">
+                <li class="card-text text-muted mb-2">Embedded & programming:</li>
+                <ul class="mb-3">
+                    <li class="card-text text-muted small mb-3">C++ (ESP32, PlatformIO), FPGA (VHDL on Quartus), Python, MATLAB, Web
+(HTML, PHP, JavaScript)</li>
+                </ul>
+            </ul>
+        </div>
+    </section>
+
+    <!-- <section id="parcours" class="section-padding bg-light-subtle border-bottom">
+        <div class="container">
+            <h2 class="h3 fw-bold mb-4">Education</h2>
+        </div>
+    </section> -->
+
+
+    <!-- <section id="contact" class="section-padding bg-light-subtle border-bottom">
+        <div class="container">
+            <h2 class="h3 fw-bold mb-4">Contact</h2>
+        </div>
+    </section> -->
+
+
+    <footer>
+        <p class="text-center text-body-secondary">Contact : hugo.aizierpro@gmail.com<br>Copyright © 2026, all rights reserved.</p>
+    </footer>
+</body>
+</html>
